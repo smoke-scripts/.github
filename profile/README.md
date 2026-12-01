@@ -28,13 +28,11 @@ Found a bug or have an idea? Open an issue in the relevant repo or drop by the D
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="160"><a href="https://github.com/BigSmoKe07"><img src="https://github.com/BigSmoKe07.png?size=200" alt="BigSmoKe07" width="90"/><br/><sub><b>BigSmoKe07</b></sub></a></td>
-<td align="center" width="160"><a href="https://github.com/NovaJrOff"><img src="https://github.com/NovaJrOff.png?size=200" alt="NovaJrOff" width="90"/><br/><sub><b>NovaJrOff</b></sub></a></td>
-<td align="center" width="160"><a href="https://github.com/spiicez21"><img src="https://github.com/spiicez21.png?size=200" alt="spiicez21" width="90"/><br/><sub><b>spiicez21</b></sub></a></td>
-</tr>
-</table>
+<a href="https://github.com/BigSmoKe07"><img src="Assets/team/BigSmoKe07.png" alt="BigSmoKe07" title="BigSmoKe07" width="50"/></a>
+&nbsp;
+<a href="https://github.com/NovaJrOff"><img src="Assets/team/NovaJrOff.png" alt="NovaJrOff" title="NovaJrOff" width="50"/></a>
+&nbsp;
+<a href="https://github.com/spiicez21"><img src="Assets/team/spiicez21.png" alt="spiicez21" title="spiicez21" width="50"/></a>
 
 </div>
 
