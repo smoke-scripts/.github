@@ -24,8 +24,26 @@ Thanks for stopping by. We build clean, fast and reliable scripts, and we keep t
 
 Found a bug or have an idea? Open an issue in the relevant repo or drop by the Discord. Every report and suggestion helps.
 
+###  Meet the team
+
 <div align="center">
 
-<sub>Made by</sub>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="Assets/logo-light.webp"/><img src="Assets/logo-dark.webp" alt="Smoke Scripts" width="90" align="middle"/></picture>
+<table>
+<tr>
+<td align="center" width="160"><a href="https://github.com/BigSmoKe07"><img src="https://github.com/BigSmoKe07.png?size=200" alt="BigSmoKe07" width="90"/><br/><sub><b>BigSmoKe07</b></sub></a></td>
+<td align="center" width="160"><a href="https://github.com/NovaJrOff"><img src="https://github.com/NovaJrOff.png?size=200" alt="NovaJrOff" width="90"/><br/><sub><b>NovaJrOff</b></sub></a></td>
+<td align="center" width="160"><a href="https://github.com/spiicez21"><img src="https://github.com/spiicez21.png?size=200" alt="spiicez21" width="90"/><br/><sub><b>spiicez21</b></sub></a></td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>Made by</sub>
+<br/>
+<picture><source media="(prefers-color-scheme: light)" srcset="Assets/logo-light.webp"/><img src="Assets/logo-dark.webp" alt="Smoke Scripts" width="110"/></picture>
 
 </div>
