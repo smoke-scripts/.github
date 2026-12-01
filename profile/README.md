@@ -2,13 +2,6 @@
 
 <img src="Assets/banner.svg" alt="Smoke Scripts" width="100%"/>
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="Assets/logo-light.webp"/>
-  <img src="Assets/logo-dark.webp" alt="Smoke Scripts logo" width="360"/>
-</picture>
-
 <br/><br/>
 
 <a href="https://smokescripts.com/"><img src="https://img.shields.io/badge/Website-smokescripts.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
@@ -33,6 +26,9 @@ Found a bug or have an idea? Open an issue in the relevant repo or drop by the D
 
 <div align="center">
 
-<sub>Made with 💨 by the Smoke Scripts team</sub>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="Assets/logo-light.webp"/>
+  <img src="Assets/logo-dark.webp" alt="Smoke Scripts logo" width="240"/>
+</picture>
 
 </div>
