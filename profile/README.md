@@ -26,9 +26,6 @@ Found a bug or have an idea? Open an issue in the relevant repo or drop by the D
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="Assets/logo-light.webp"/>
-  <img src="Assets/logo-dark.webp" alt="Smoke Scripts logo" width="240"/>
-</picture>
+<sub>Made by</sub>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="Assets/logo-light.webp"/><img src="Assets/logo-dark.webp" alt="Smoke Scripts" width="90" align="middle"/></picture>
 
 </div>
